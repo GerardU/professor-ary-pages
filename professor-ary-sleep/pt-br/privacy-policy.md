@@ -1,4 +1,5 @@
 ---
+lang: pt-BR
 ---
 
 # Política de Privacidade do Professor Ary: Baby Sleep
@@ -9,10 +10,10 @@ O Professor Ary: Baby Sleep foi projetado com respeito à sua privacidade. A ver
 
 ## Coleta e armazenamento de dados
 - **Versão gratuita**: Perfis, registros de sono, lembretes e configurações ficam salvos localmente no SQLite do seu aparelho. Nomes, datas de nascimento e horários exatos de sono não são enviados para a análise do produto.
-- **Nuvem Sleep+**: Ao habilitar o Sleep+, seus dados são sincronizados no Supabase usando Iniciar sessão com a Apple. Não coletamos fotos de crianças, contatos ou localização.
+- **Backup opcional na nuvem com o Sleep+**. Se você ativar o backup na nuvem e iniciar sessão com a Apple, o Supabase armazenará os perfis e os registros de sono, incluindo notas e observações sobre a posição da cabeça. Quem aceitar seu convite para compartilhar o diário poderá ler esses dados. O app não pede acesso a fotos, contatos ou localização.
 
 ## Compras no aplicativo
-Processadas pela Apple via App Store. O RevenueCat gerencia recibos anônimos para validar assinaturas. Não armazenamos informações de pagamento.
+A Apple processa os pagamentos. O RevenueCat verifica o acesso usando recibos e um identificador de usuário do app que pode ser vinculado à sua conta quando você iniciar sessão. Não armazenamos dados do cartão.
 
 ## Análise e rastreamento
 O Professor Ary: Baby Sleep usa análise própria e minimizada, hospedada em nosso projeto do Supabase. Os eventos podem incluir um identificador aleatório da instalação, nome e horário do evento, versão e build do app, idioma, nível de acesso, tela ou origem, plano ou rótulo do experimento e faixas aproximadas da qualidade da previsão. Eles nunca incluem nomes, datas de nascimento, identificadores do bebê ou da família, contas Apple ou Sleep+, convites, horários exatos de sono, notas, contatos, localização, identificadores de publicidade nem erros em texto livre.
@@ -20,7 +21,9 @@ O Professor Ary: Baby Sleep usa análise própria e minimizada, hospedada em nos
 O identificador da instalação não é vinculado a uma conta Apple ou Sleep+ e não é usado para publicidade ou rastreamento entre apps. O app não contém SDK de análise de terceiros, rastreador de anúncios nem integração com corretores de dados. O Supabase pode processar temporariamente informações de rede para prestar e proteger o serviço. As linhas de eventos são excluídas automaticamente 13 meses após o recebimento. Não vendemos nem monetizamos dados pessoais.
 
 ## Exclusão de conta
-Você pode excluir sua conta na nuvem e todos os dados da família em Ajustes → Conta. A exclusão é permanente e não cancela a assinatura da App Store. Como o identificador anônimo da análise não é vinculado à conta, esses eventos seguem o prazo separado de exclusão de 13 meses.
+Acesse Ajustes → Conta. Escolha se quer manter seus registros pessoais ou apagar todos os registros deste dispositivo e confirme. Ao excluir a conta, seu perfil do Baby Sleep e os diários familiares que você criou serão apagados da nuvem de forma permanente. Se você entrou na família por convite, o diário compartilhado será removido deste dispositivo. Quem convidou você manterá o diário. Cancele a assinatura da App Store separadamente.
+
+Os eventos de análise não estão vinculados à sua conta e são excluídos 13 meses após o recebimento.
 
 ## Contato
 Suporte e privacidade: https://gerardu.github.io/professor-ary-pages/professor-ary-sleep/pt-br/support

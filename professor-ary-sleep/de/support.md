@@ -1,19 +1,20 @@
 ---
+lang: de-DE
 ---
 
 # Professor Ary: Baby Sleep Support
 
 Ruhiger Wachfenster-Assistent und Schlaftracker.
 
-## Common Questions
+## Häufige Fragen
 
-### Wird ein Account benötigt?
+### Brauche ich ein Konto?
 
-Nein. Die Basisversion funktioniert vollständig offline ohne Account.
+Nein. Du kannst den Schlaf auch ohne Konto und ohne Internetverbindung aufzeichnen.
 
 ### Wie werden Wachfenster berechnet?
 
-Prognosen starten mit Altersdurchschnitten und lernen mit jedem protokollierten Tag das individuelle Schlafmuster Ihres Babys. Es sind Orientierungshilfen, keine medizinischen Vorschriften.
+Ary nutzt Studien zum Schlaf gleichaltriger Babys und passt die Schätzungen an deine letzten Einträge an. Die Zeiten helfen dir bei der Planung. Die geschätzte Aufwachzeit zeigt, wann dein Baby von selbst aufwachen könnte. Bei Fragen zu Schlaf oder Sicherheit hilft dir deine Kinderarztpraxis. [Dias et al. (2018)](https://pubmed.ncbi.nlm.nih.gov/29356197/) · [Galland et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/21784676/)
 
 ### Was bietet Sleep+?
 
@@ -21,8 +22,10 @@ Cloud-Backup, Gerätesynchronisation, Teilen mit Bezugspersonen, flexible Erinne
 
 ### Wie lade ich eine Bezugsperson ein?
 
-Unter Einstellungen → Familie erstellen Sie einen Einladungscode für eine weitere Person.
+Mit aktivem Sleep+ kannst du unter Einstellungen → Familie eine weitere Person per Code oder Link einladen.
 
 ### Wie lösche ich meine Cloud-Daten?
 
-Unter Einstellungen → Account → Cloud-Account löschen können Sie alle Serverdaten entfernen.
+Öffne Einstellungen → Konto. Wähle, ob du deine persönlichen Einträge behalten oder alle Einträge auf diesem Gerät löschen möchtest. Bestätige deine Wahl. Wenn du dein Konto löschst, werden dein Baby-Sleep-Profil und die von dir erstellten Familientagebücher dauerhaft aus der Cloud gelöscht. Wurdest du eingeladen, wird das gemeinsame Tagebuch von diesem Gerät entfernt. Wer dich eingeladen hat, behält es. Ein App-Store-Abo musst du separat kündigen.
+
+Brauchst du Hilfe? Nenne die App-Version und das Gerätemodell. Lass den Namen, das Geburtsdatum und die Schlafdaten deines Babys weg. [professoraryapp@gmail.com](mailto:professoraryapp@gmail.com)
